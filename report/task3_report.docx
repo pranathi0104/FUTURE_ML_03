@@ -1,0 +1,203 @@
+# AI-Powered Resume Screening & Candidate Ranking System
+
+## Submitted By
+
+**Name:** Korupolu Pranathi
+**Program:** Bachelor of Technology (B.Tech) – Computer Science and Engineering
+**Institute:** Vignan's Institute of Information Technology, Visakhapatnam
+**Organization:** Future Interns
+**Project:** Machine Learning Task 3 – Resume / Candidate Screening System
+
+---
+
+# Abstract
+
+Recruitment is an essential process for organizations, but manually screening hundreds of resumes for a single job role is time-consuming, inconsistent, and prone to human error. Modern organizations increasingly use Artificial Intelligence and Machine Learning techniques to automate resume screening and candidate ranking.
+
+The objective of this project is to develop an AI-powered Resume Screening and Candidate Ranking System that automatically analyzes resumes, extracts relevant skills, compares them with job requirements, and ranks candidates based on their suitability for a given role. The system also identifies missing skills and provides recommendations to support recruiters in making faster and more informed hiring decisions.
+
+The solution combines Natural Language Processing (NLP), skill extraction, ATS scoring, and interactive data visualization through a Streamlit dashboard. The system dynamically updates candidate rankings according to the entered job description and provides meaningful insights into candidate suitability.
+
+---
+
+# Problem Statement
+
+Recruiters often receive a large number of resumes for a single job opening. Manual resume screening requires significant time and effort and may lead to inconsistent evaluation of candidates.
+
+The key challenges include:
+
+* Large volume of resumes
+* Time-consuming manual screening
+* Difficulty in identifying relevant skills
+* Inconsistent candidate evaluation
+* Inefficient ranking of applicants
+
+This project aims to address these challenges by developing an intelligent resume screening and ranking system.
+
+---
+
+# Objectives
+
+The main objectives of this project are:
+
+* To preprocess and clean resume text data
+* To extract technical skills from resumes
+* To compare candidate skills with job requirements
+* To calculate ATS scores for candidate evaluation
+* To rank candidates according to role suitability
+* To identify missing skills and skill gaps
+* To build an interactive dashboard for visualization and analysis
+
+---
+
+# Dataset Description
+
+Dataset Used: Kaggle Resume Dataset
+
+The dataset contains resume information from multiple professional categories and includes:
+
+* Resume Text
+* Resume Category
+* Candidate Information
+
+Total number of resumes: 2,484
+
+The dataset provides resumes from various domains such as Engineering, Banking, Healthcare, HR, Business Development, Information Technology, Agriculture, Aviation, and several others.
+
+---
+
+# Methodology
+
+## Step 1: Data Collection
+
+The Kaggle Resume Dataset was collected and loaded into a Pandas DataFrame.
+
+## Step 2: Data Preprocessing
+
+Resume text was cleaned by:
+
+* Converting text to lowercase
+* Removing special characters
+* Removing extra spaces
+* Normalizing text
+
+## Step 3: Skill Extraction
+
+Important technical skills were extracted from resume text, including:
+
+* Python
+* Machine Learning
+* SQL
+* Pandas
+* NumPy
+* Scikit-learn
+* Natural Language Processing
+* Streamlit
+* TensorFlow
+* Tableau
+* AWS
+* Excel
+
+## Step 4: ATS Score Calculation
+
+An Applicant Tracking System (ATS) score was calculated based on:
+
+* Skill matching
+* Weighted skill importance
+* Bonus scoring
+* Candidate ranking
+
+## Step 5: Candidate Ranking
+
+Candidates were ranked according to their ATS scores and recommendation categories were generated.
+
+Recommendation categories include:
+
+* Highly Recommended
+* Recommended
+* Consider
+* Not Recommended
+
+## Step 6: Dashboard Development
+
+An interactive Streamlit dashboard was developed to provide:
+
+* Job description input
+* Top candidate identification
+* Skill gap analysis
+* Candidate rankings
+* Recommendation distribution
+* ATS score distribution
+* Downloadable ranking reports
+
+---
+
+# Technologies Used
+
+Programming Language:
+
+* Python
+
+Libraries:
+
+* Pandas
+* NumPy
+* Scikit-learn
+* Plotly
+* Streamlit
+
+Development Tools:
+
+* Jupyter Notebook
+* Visual Studio Code
+* Git and GitHub
+
+---
+
+# Results
+
+The developed system successfully:
+
+* Screened resumes automatically
+* Extracted candidate skills
+* Calculated ATS scores
+* Ranked candidates dynamically
+* Identified missing skills
+* Generated recruiter recommendations
+* Visualized results through an interactive dashboard
+
+The system demonstrated how AI and NLP techniques can simplify resume screening and improve recruitment efficiency.
+
+---
+
+# Conclusion
+
+The AI-Powered Resume Screening and Candidate Ranking System successfully automates the resume evaluation process by combining Natural Language Processing, skill extraction, and ATS scoring techniques. The project significantly reduces manual effort in resume screening and provides recruiters with a faster and more structured approach to candidate evaluation.
+
+The developed system serves as a practical example of how Machine Learning and NLP can be applied to real-world recruitment problems and can be further extended into a complete AI-driven recruitment platform.
+
+---
+
+# Future Enhancements
+
+The project can be extended by incorporating:
+
+* Resume PDF upload and parsing
+* Job description file upload
+* Semantic similarity using advanced language models
+* AI-generated candidate summaries
+* PDF report generation
+* Recruiter feedback integration
+* Deployment on cloud platforms for large-scale recruitment applications
+
+---
+
+# References
+
+1. Kaggle Resume Dataset
+2. Scikit-learn Documentation
+3. Streamlit Documentation
+4. Plotly Documentation
+5. Pandas Documentation
+6. NumPy Documentation
+7. Python Official Documentation
